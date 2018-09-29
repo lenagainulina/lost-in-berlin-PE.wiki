@@ -1,5 +1,3 @@
-# Lost-in-Berlin Wiki
-
 ## Basic description
 App offers a quick B2C mediation in a touristic branch. Same model can be later expanded on other service branches. 
 
