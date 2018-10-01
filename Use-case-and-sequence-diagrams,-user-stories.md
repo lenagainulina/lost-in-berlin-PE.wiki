@@ -25,8 +25,13 @@
 3. As a client I can enter order details (date, time, number of participants and additional information) so that I can inform guides about my preferences in advance.
 4. As a client I can press "Post my order" button so that I send my request to all of the businesses I have chosen before.
 5. As a client I can get order confirmation e-mail with a link to the order form so that I can open the order form after I have closed the application.
-5. As a client I can press "Post my order" button again in case I didn't like the busineess which contacted me so that I can address the rest of the businesses I have chosen before.
-6. As a client I can close 
+6. As a client I can press "Post my order" button **again** in case I didn't like the busineess which contacted me so that I can address the rest of the businesses I have chosen before.
+7. As a client I can see the status of my order(posted/pending/accepted by <business name>) on the status bar of the order form so I can easily track my order. 
+8. As a client I can get an e-mail notification once a business accepts my order with a link to the order page so that I know for sure that my order has been taken and know when I'm going to be contacted. 
+9. As a client I can press "Close my order" button once I have found the business I like or if I decided to so that I can delete my order from the system and go back to the page with business profiles.
+## Take order
+1. As a business I can click on the "active" order in my order list so that I can get the client's contact information and get in touch with him.
+2. As a business I can see the orders "on hold", which were taken by other businesses but aren't closed yet so that I know which orders can eventually become available for me. 
 # Sequence diagram
 ## Choose a business
 ![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Choose%20a%20business.png)
