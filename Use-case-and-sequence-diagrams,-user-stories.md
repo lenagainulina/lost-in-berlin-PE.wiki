@@ -38,7 +38,7 @@
 ## System entry
 ![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/System%20entry.png)
 ## Update account
-https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Update%20account.png
+![]https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Update%20account.png
 ## Choose a business
 ![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Choose%20a%20business%20.png)
 ## Make order
