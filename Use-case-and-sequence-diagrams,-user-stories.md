@@ -24,7 +24,9 @@
 2. As a client I can add a prefered way of communication to my contact info by marking it so that I can make the communication process easier, faster or cheaper. 
 3. As a client I can enter order details (date, time, number of participants and additional information) so that I can inform guides about my preferences in advance.
 4. As a client I can press "Post my order" button so that I send my request to all of the businesses I have chosen before.
-5. As a client I can press "Post my order" button again in case I didn't like the busineess which contacted me wasn't so that I can address ...
+5. As a client I can get order confirmation e-mail with a link to the order form so that I can open the order form after I have closed the application.
+5. As a client I can press "Post my order" button again in case I didn't like the busineess which contacted me so that I can address the rest of the businesses I have chosen before.
+6. As a client I can close 
 # Sequence diagram
 ## Choose a business
 ![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Choose%20a%20business.png)
