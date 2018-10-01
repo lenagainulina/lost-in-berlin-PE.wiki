@@ -33,5 +33,15 @@
 2. As a client I can get an e-mail notification once a business accepts my order with a link to the order page so that I know for sure that my order has been taken and know when I'm going to be contacted. 
 3. As a business I can see the orders "on hold", which were taken by other businesses but aren't closed yet so that I know which orders can eventually become available for me. 
 # Sequence diagram
+## Index page
+![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Index%20page.png)
+## System entry
+![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/System%20entry.png)
+## Update account
+![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Choose%20a%20business%20.png)
 ## Choose a business
 ![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Choose%20a%20business.png)
+## Make order
+![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Make%20order.png)
+## Take order
+![](https://github.com/lenagainulina/lost-in-berlin-PE/blob/master/Take%20order.png)
